@@ -1,4 +1,4 @@
-List of the potential activities of User in Mention service:
+List of potential activities of User in Mention service:
 
 **Individual Activities**
 * Register (Sign Up)
@@ -19,7 +19,7 @@ List of the potential activities of User in Mention service:
 * View Posts
 * View Messages
 * Write Message (or reply)
-* Make Post
+* Create Post
 * Make Comment
 * Delete Post
 * Delete Comment
