@@ -16,3 +16,5 @@ Classes created and deleted to get used to the workflow.
 **July 17, 2018:**
 
 Created pom.xml with basic plugins and dependecies: https://github.com/upastushyna/Mention/commit/e4c216a291049a2e400d9fc32e4c64e04ee1b00a
+
+Added maven-checkstyle-plugin to pom.xml: https://github.com/upastushyna/Mention/commit/163378f677163d42e65bb52dd298c0771eca074d
