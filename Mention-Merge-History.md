@@ -12,3 +12,7 @@ Deleted vcs.xml: https://github.com/upastushyna/Mention/commit/1e74b883e60e40050
 Added file.txt to store project information: https://github.com/upastushyna/Mention/commit/1d1acb58537de0cf8bd2191d0069dd44564d8153
 
 Classes created and deleted to get used to the workflow.
+
+**July 17, 2018:**
+
+Created pom.xml with basic plugins and dependecies: https://github.com/upastushyna/Mention/commit/e4c216a291049a2e400d9fc32e4c64e04ee1b00a
