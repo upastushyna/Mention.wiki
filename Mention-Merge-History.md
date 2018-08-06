@@ -1,0 +1,14 @@
+**July 16, 2018:**
+
+Project created. Initial commit:
+https://github.com/upastushyna/Mention/commit/6611b5649786761efe4732157d253bd943601c98
+
+Created .gitignore: https://github.com/upastushyna/Mention/commit/b7b8c226f9991239695f3d86d1b2ef6f16c261d8
+
+Updated .gitignore: https://github.com/upastushyna/Mention/commit/b287313323d06354a4cd120e699ab75a73ac226b
+
+Deleted vcs.xml: https://github.com/upastushyna/Mention/commit/1e74b883e60e400508e63a832fa8bb57d4f78cd4
+
+Added file.txt to store project information: https://github.com/upastushyna/Mention/commit/1d1acb58537de0cf8bd2191d0069dd44564d8153
+
+Classes created and deleted to get used to the workflow.
