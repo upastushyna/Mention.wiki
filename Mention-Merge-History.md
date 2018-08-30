@@ -86,6 +86,8 @@ https://github.com/upastushyna/Mention/commit/96f08e86638551abfda1903da44a626751
 Updated ESLint configuration in .eslintrc and package.json:
 https://github.com/upastushyna/Mention/commit/af172587e956aa28e3d32e945d4339a3733838ba
 
+**July 21, 2018:**
+
 Added settings.xml for SonarQube configuration:
 https://github.com/upastushyna/Mention/commit/453ad86c555bfd96db605f7ec125357fae8a41ec
 
@@ -94,3 +96,7 @@ Body.js, CreatePost.js, Favorites.js, Messages.js, Navigation.js, Profile.js.
 Updated index.js and registerServiceWorker.js:
 https://github.com/upastushyna/Mention/commit/ba0abf07a4c5a9977d4ddd4f581645099d085d06
 
+Created Post entity, PostController, PostDao and PostService interfaces and implementations. Updated User entity with post mapping:
+https://github.com/upastushyna/Mention/commit/983b79d96e2261b096b1d85ea901718889881f04
+
+**July 23, 2018:**
