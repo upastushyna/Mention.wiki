@@ -58,3 +58,25 @@ https://github.com/upastushyna/Mention/commit/31a87d5f96e561b3fce297f2c7216db2c7
 Updated travis.yml with "- mvn clean test" script:
 https://github.com/upastushyna/Mention/commit/019bfaac739a4992cf6927781a60f06ed7e93ffe
 
+Updated maven-checkstyle-plugin in pom.xml:
+https://github.com/upastushyna/Mention/commit/3a1d58213d1b426f1ccbf965ab2802dbfa48c048
+
+Updated travis.yml:
+https://github.com/upastushyna/Mention/commit/1cff38867a0a33ae9ffaba39f8edc1bc0749671c
+
+Added - mvn clean test jacoco:report coveralls:report to travis.yml:
+https://github.com/upastushyna/Mention/commit/3e68935ead146ace7934717cf7f37b09f246800a
+
+Updated Checkstyle with new indentation rules:
+https://github.com/upastushyna/Mention/commit/ab45c5f377ecc26e130ec2c11aa09fe213cb3fb2
+
+**July 18, 2018:**
+
+Updated .gitignore with *.iml and "target" folder. Added additional pom.xml to the server side package. Updated parent pom.xml for proper packaging. Added SpringBootConfiguration.java and HelloMention.java:
+https://github.com/upastushyna/Mention/commit/dc3df9a1c57340ee5020994cc070cbf1eb4120ef
+
+Updated pom.xml and application.properties to use h2 local database:
+https://github.com/upastushyna/Mention/commit/345294636acd1df7f65cc9588c89a20384146f7b
+
+**July 19, 2018:**
+
