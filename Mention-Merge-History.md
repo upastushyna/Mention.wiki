@@ -78,5 +78,19 @@ https://github.com/upastushyna/Mention/commit/dc3df9a1c57340ee5020994cc070cbf1eb
 Updated pom.xml and application.properties to use h2 local database:
 https://github.com/upastushyna/Mention/commit/345294636acd1df7f65cc9588c89a20384146f7b
 
-**July 19, 2018:**
+**July 20, 2018:**
+
+Added _(underscore) to naming patterns. Created UserDao and UserService interfaces and implementations. Created User entity and UserController. Moved application.properties and updated database connection properties:
+https://github.com/upastushyna/Mention/commit/96f08e86638551abfda1903da44a6267518fe5f4
+
+Updated ESLint configuration in .eslintrc and package.json:
+https://github.com/upastushyna/Mention/commit/af172587e956aa28e3d32e945d4339a3733838ba
+
+Added settings.xml for SonarQube configuration:
+https://github.com/upastushyna/Mention/commit/453ad86c555bfd96db605f7ec125357fae8a41ec
+
+Implemented React-Route. Updated App.js with routes and created basic page structure with the following components:
+Body.js, CreatePost.js, Favorites.js, Messages.js, Navigation.js, Profile.js.
+Updated index.js and registerServiceWorker.js:
+https://github.com/upastushyna/Mention/commit/ba0abf07a4c5a9977d4ddd4f581645099d085d06
 
