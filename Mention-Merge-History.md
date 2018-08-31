@@ -165,3 +165,26 @@ https://github.com/upastushyna/Mention/commit/1ac9b42a7c9c9bd7e167cb1e379a52136d
 
 **July 30, 2018:**
 
+Create login page. Created registration page. Fixed BEM names and class names:
+https://github.com/upastushyna/Mention/commit/bf5f2a4373902f05c55ae95b48d4a8aa90e66401
+***
+Created Like Entity, DAO, Service, Controller, Repo. Added Like to User and Post entities:
+https://github.com/upastushyna/Mention/commit/2d635e2082df199c0ef270f0bebe9bf98b5236c6
+***
+Updated Login.js and styles, fixed class names:
+https://github.com/upastushyna/Mention/commit/4808f280b36d754ee223bc7003d39013a075be07
+***
+Created Follow entity. Changed database table column naming. Updated after resoling conflicts in this branch. Changed naming of fields: signer -> followedUser. Fixed Line length. Corrected mapping (follower - followedUsers, followedUser - followers), added @EntityListeners(AuditingEntityListener.class), deleted modifyTimestamp:
+https://github.com/upastushyna/Mention/commit/7433a0364d10d20897b44db17e430b6823a152ea
+***
+Created Follow DAO, Service, Controller:
+https://github.com/upastushyna/Mention/commit/e537af62ea09545ecbac98697e55de9b6551127a
+***
+Renamed DAO package and its contents to Repository. Added @repository annotation to classes in Repository package:
+https://github.com/upastushyna/Mention/commit/02eccbfbf41a53fe7e660a354dc6a9915dfe9b21
+***
+Completed transition from DAO to Repository:
+https://github.com/upastushyna/Mention/commit/a143f76704a3bedf23c057356b23e2551b54632e
+
+**August 1, 2018:**
+
