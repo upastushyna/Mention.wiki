@@ -129,3 +129,39 @@ https://github.com/upastushyna/Mention/commit/d15de276f92dfcd3eaaa2a89193d1f8fdf
 ***
 Implemented CrudRepository. Implemented JpaRepository, replaced field injection to constructor injection in services implementaitons, removed commented code. Updated travis script and removed Jacoco. Deleted *DaoImpl files. Added constructor injection to all controllers:
 https://github.com/upastushyna/Mention/commit/2aed4984b9b50b3e4261def28d1c811b85556f59
+
+**July 25, 2018:**
+
+Created Favotire entity. Added favorites to Post and User entities. Did some code cleaning:
+https://github.com/upastushyna/Mention/commit/fa6233362b802829569d4390215d47e11a6a7351
+***
+Created Chat entity. Added chat to Comment, Post, Message and User entities. Updated Favorite entity:
+https://github.com/upastushyna/Mention/commit/5be8a98c2fe1daff9c941a3c9c7b113624d4e9f5
+***
+Added Chat repo, service, controller. Added favorites to other entities:
+https://github.com/upastushyna/Mention/commit/d133ed02f3705ff333b881c65c3c9c25f28ed479
+***
+Created DAO, Service, Controller for Favorite. Moved @transactional from controller layer to service layer:
+https://github.com/upastushyna/Mention/commit/8f2c684e0a20db42966796c4e0509e6044925200
+***
+Created DAO, Service, Controller for Comment:
+https://github.com/upastushyna/Mention/commit/c402b683a453860937c72a54793c0f83108aa6f0
+***
+Added navigation menu with styles:
+https://github.com/upastushyna/Mention/commit/e786de249130105823c16fa811a9e1141bc82876
+
+**July 26, 2018:**
+
+Created Profile entity and added it to other entities:
+https://github.com/upastushyna/Mention/commit/8bcc031f6de737e71c553ff5b23b355f01d5f9df
+
+**July 28, 2018:**
+
+Added Profile Dao, Service, Controller. Updated User and Profile entities:
+https://github.com/upastushyna/Mention/commit/668d4cb604170708e49c25bbf65f5b65dde85caf
+***
+Reworked chat and message entities. No need for 3rd column anymore:
+https://github.com/upastushyna/Mention/commit/1ac9b42a7c9c9bd7e167cb1e379a52136df11c21
+
+**July 30, 2018:**
+
