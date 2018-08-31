@@ -2,44 +2,44 @@
 
 Project created. Initial commit:
 https://github.com/upastushyna/Mention/commit/6611b5649786761efe4732157d253bd943601c98
-
+***
 Created .gitignore: https://github.com/upastushyna/Mention/commit/b7b8c226f9991239695f3d86d1b2ef6f16c261d8
-
+***
 Updated .gitignore: https://github.com/upastushyna/Mention/commit/b287313323d06354a4cd120e699ab75a73ac226b
-
+***
 Deleted vcs.xml: https://github.com/upastushyna/Mention/commit/1e74b883e60e400508e63a832fa8bb57d4f78cd4
-
+***
 Added file.txt to store project information: https://github.com/upastushyna/Mention/commit/1d1acb58537de0cf8bd2191d0069dd44564d8153
-
+***
 Classes created and deleted to get used to the workflow.
 
 **July 17, 2018:**
 
 Created pom.xml with basic plugins and dependecies: https://github.com/upastushyna/Mention/commit/e4c216a291049a2e400d9fc32e4c64e04ee1b00a
-
+***
 Added maven-checkstyle-plugin to pom.xml: https://github.com/upastushyna/Mention/commit/163378f677163d42e65bb52dd298c0771eca074d
-
+***
 Added coveralls-maven-plugin to pom.xml:
 https://github.com/upastushyna/Mention/commit/b1cdd832ea21b7f833b003a7de7b2dc044b77336
-
+***
 Updated maven-checkstyle-plugin in pom.xml:
 https://github.com/upastushyna/Mention/commit/bbf5f016f991e66ed8bced4210b6817cf38f4668
-
+***
 Created checkstyle_config.xml:
 https://github.com/upastushyna/Mention/commit/042e9e8d2b73eb26de496b03cf9e146dc77022e5
-
+***
 Updated README.md, added Travis CI badge:
 https://github.com/upastushyna/Mention/commit/2cc20dd80f80f0d34e04f5ef00dd326a41996fea
-
+***
 Created frontend React app skeleton. Added .gitignore to frontend:
 https://github.com/upastushyna/Mention/commit/9d8e60a7f21b5f911324a13697e5cfd768075985
-
+***
 Added spring-boot-starter-data-jpa to pom.xml:
 https://github.com/upastushyna/Mention/commit/7026fd45ddffdb7cc605ea6406e407804bbe5295
-
+***
 Removed an extra .gitignore from frontend package:
 https://github.com/upastushyna/Mention/commit/afdb5756cc97b4c80e87b77fa02f9a5f8eba3f12
-
+***
 Added a number of dependancies to pom.xml:
 -spring-boot-starter-parent
 -spring-boot-starter-web
@@ -48,25 +48,25 @@ Added a number of dependancies to pom.xml:
 -maven-compiler-plugin
 -spring-boot-maven-plugin
 https://github.com/upastushyna/Mention/commit/8305672f7c4578e599923623774ff1f46c31ca96
-
+***
 Added travis.yml to the project:
 https://github.com/upastushyna/Mention/commit/273e6d7ff66adad3a9ff4afcd312f92d337abe59
-
+***
 Updated frontend. Changed package.json and manifest.json. Added index.html, index.js, App.js and registerServiceWorker.js. Added basic .css for created files:
 https://github.com/upastushyna/Mention/commit/31a87d5f96e561b3fce297f2c7216db2c7717f6d
-
+***
 Updated travis.yml with "- mvn clean test" script:
 https://github.com/upastushyna/Mention/commit/019bfaac739a4992cf6927781a60f06ed7e93ffe
-
+***
 Updated maven-checkstyle-plugin in pom.xml:
 https://github.com/upastushyna/Mention/commit/3a1d58213d1b426f1ccbf965ab2802dbfa48c048
-
+***
 Updated travis.yml:
 https://github.com/upastushyna/Mention/commit/1cff38867a0a33ae9ffaba39f8edc1bc0749671c
-
+***
 Added - mvn clean test jacoco:report coveralls:report to travis.yml:
 https://github.com/upastushyna/Mention/commit/3e68935ead146ace7934717cf7f37b09f246800a
-
+***
 Updated Checkstyle with new indentation rules:
 https://github.com/upastushyna/Mention/commit/ab45c5f377ecc26e130ec2c11aa09fe213cb3fb2
 
@@ -74,7 +74,7 @@ https://github.com/upastushyna/Mention/commit/ab45c5f377ecc26e130ec2c11aa09fe213
 
 Updated .gitignore with *.iml and "target" folder. Added additional pom.xml to the server side package. Updated parent pom.xml for proper packaging. Added SpringBootConfiguration.java and HelloMention.java:
 https://github.com/upastushyna/Mention/commit/dc3df9a1c57340ee5020994cc070cbf1eb4120ef
-
+***
 Updated pom.xml and application.properties to use h2 local database:
 https://github.com/upastushyna/Mention/commit/345294636acd1df7f65cc9588c89a20384146f7b
 
@@ -82,7 +82,7 @@ https://github.com/upastushyna/Mention/commit/345294636acd1df7f65cc9588c89a20384
 
 Added _(underscore) to naming patterns. Created UserDao and UserService interfaces and implementations. Created User entity and UserController. Moved application.properties and updated database connection properties:
 https://github.com/upastushyna/Mention/commit/96f08e86638551abfda1903da44a6267518fe5f4
-
+***
 Updated ESLint configuration in .eslintrc and package.json:
 https://github.com/upastushyna/Mention/commit/af172587e956aa28e3d32e945d4339a3733838ba
 
@@ -90,62 +90,42 @@ https://github.com/upastushyna/Mention/commit/af172587e956aa28e3d32e945d4339a373
 
 Added settings.xml for SonarQube configuration:
 https://github.com/upastushyna/Mention/commit/453ad86c555bfd96db605f7ec125357fae8a41ec
-
+***
 Implemented React-Route. Updated App.js with routes and created basic page structure with the following components:
 Body.js, CreatePost.js, Favorites.js, Messages.js, Navigation.js, Profile.js.
 Updated index.js and registerServiceWorker.js:
 https://github.com/upastushyna/Mention/commit/ba0abf07a4c5a9977d4ddd4f581645099d085d06
-
+***
 Created Post entity, PostController, PostDao and PostService interfaces and implementations. Updated User entity with post mapping:
 https://github.com/upastushyna/Mention/commit/983b79d96e2261b096b1d85ea901718889881f04
-
+***
 Added SASS compiler, changed gitignore, deleted asset-manifest.json, deleted index.html, deleted manifest.json, deleted service-worker.js, deleted main.9b912786.css.map, deleted main.90800099.js, deleted main.90800099.js.map:
 https://github.com/upastushyna/Mention/commit/d0ef49a7890874a757312ee059467a8c0d04e210
-
+***
 Configured Stylelint, changed .gitignore, deleted favicon.ico:
 https://github.com/upastushyna/Mention/commit/0ee2e20af9c2764f476a395d28b113b409b75a50
 
 **July 23, 2018:**
 
-* Added Message entity with all joins
-* Fixed all the naming in project. No more underscores ¯\_(ツ)_/¯
-* Changed column names to lowercase in Entities
-* Changed date creation to @TeMPOraL and @CreateTimestamp, other minor changes
-* Minor changes. Removed unused imports and dependencies
+Added Message entity with all joins. Fixed all the naming in project. No more underscores ¯\_(ツ)_/¯. Changed column names to lowercase in Entities. Changed date creation to @TeMPOraL and @CreateTimestamp, other minor changes. Minor changes. Removed unused imports and dependencies:
 https://github.com/upastushyna/Mention/commit/37b1a66960ecdd83b6064d55a4a8a55f2242b076
-
-* Added 404 page react
-* Changed 404 page react - deleted <Fragment/> from Homepage component
+***
+Added 404 page react. Changed 404 page react - deleted <Fragment/> from Homepage component:
 https://github.com/upastushyna/Mention/commit/4943260380126462c898ed1059d5eec2289392ee
-
+***
 Fixed issues with .css fila paths:
 https://github.com/upastushyna/Mention/commit/3a503b07c29c7f16b7b8bd77ab8f77a4ab58b498
 
 **July 24, 2018:**
 
-* Added logger
-* Added slf4j-log4j12
-* Sorted proper dependencies for slf4j-log4j12 in pom.xml
-* Removed unnecessary dependencies
+Added logger. Added slf4j-log4j12. Sorted proper dependencies for slf4j-log4j12 in pom.xml. Removed unnecessary dependencies:
 https://github.com/upastushyna/Mention/commit/ba720fbde30d9e6e3c2d3fb951c41eec8e455a54
-
-* Created fields for Comment entity
-* Added getters and setters for Comment entity
-* Added OneTomany and ManyToOne database mapping to Comment entity
-* Fixed imports in Post class
-* Fixed checkstyle bugs in Post class
-* Modifed timestamps, added @EnableJpaAuditing, added @column(name = "comment_id"), fixed typing errors
+***
+Created fields for Comment entity. Added getters and setters for Comment entity. Added OneTomany and ManyToOne database mapping to Comment entity. Fixed imports in Post class. Fixed checkstyle bugs in Post class. Modifed timestamps, added @EnableJpaAuditing, added @column(name = "comment_id"), fixed typing errors:
 https://github.com/upastushyna/Mention/commit/9f45846f58722dfa8bac7aa93acdb283179cc73d
-
-* Added Lombok data handler and removed old getters and setters in Entities
-* Added MessageDao and MessageService interfaces and implementations
-* Created MessageController
-* Updated User, Post, Comment, Message entities to reflect changes to data handling
+***
+Added Lombok data handler and removed old getters and setters in Entities. Added MessageDao and MessageService interfaces and implementations. Created MessageController. Updated User, Post, Comment, Message entities to reflect changes to data handling:
 https://github.com/upastushyna/Mention/commit/d15de276f92dfcd3eaaa2a89193d1f8fdfdeecd8
-
-* Implemented CrudRepository
-* Implemented JpaRepository, replaced field injection to constructor injection in services implementaitons, removed commented code
-* Updated travis script and removed Jacoco
-* Deleted *DaoImpl files
-* Added constructor injection to all controllers
+***
+Implemented CrudRepository. Implemented JpaRepository, replaced field injection to constructor injection in services implementaitons, removed commented code. Updated travis script and removed Jacoco. Deleted *DaoImpl files. Added constructor injection to all controllers:
 https://github.com/upastushyna/Mention/commit/2aed4984b9b50b3e4261def28d1c811b85556f59
