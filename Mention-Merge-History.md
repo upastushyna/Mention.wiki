@@ -99,4 +99,53 @@ https://github.com/upastushyna/Mention/commit/ba0abf07a4c5a9977d4ddd4f581645099d
 Created Post entity, PostController, PostDao and PostService interfaces and implementations. Updated User entity with post mapping:
 https://github.com/upastushyna/Mention/commit/983b79d96e2261b096b1d85ea901718889881f04
 
+Added SASS compiler, changed gitignore, deleted asset-manifest.json, deleted index.html, deleted manifest.json, deleted service-worker.js, deleted main.9b912786.css.map, deleted main.90800099.js, deleted main.90800099.js.map:
+https://github.com/upastushyna/Mention/commit/d0ef49a7890874a757312ee059467a8c0d04e210
+
+Configured Stylelint, changed .gitignore, deleted favicon.ico:
+https://github.com/upastushyna/Mention/commit/0ee2e20af9c2764f476a395d28b113b409b75a50
+
 **July 23, 2018:**
+
+* Added Message entity with all joins
+* Fixed all the naming in project. No more underscores ¯\_(ツ)_/¯
+* Changed column names to lowercase in Entities
+* Changed date creation to @TeMPOraL and @CreateTimestamp, other minor changes
+* Minor changes. Removed unused imports and dependencies
+https://github.com/upastushyna/Mention/commit/37b1a66960ecdd83b6064d55a4a8a55f2242b076
+
+* Added 404 page react
+* Changed 404 page react - deleted <Fragment/> from Homepage component
+https://github.com/upastushyna/Mention/commit/4943260380126462c898ed1059d5eec2289392ee
+
+Fixed issues with .css fila paths:
+https://github.com/upastushyna/Mention/commit/3a503b07c29c7f16b7b8bd77ab8f77a4ab58b498
+
+**July 24, 2018:**
+
+* Added logger
+* Added slf4j-log4j12
+* Sorted proper dependencies for slf4j-log4j12 in pom.xml
+* Removed unnecessary dependencies
+https://github.com/upastushyna/Mention/commit/ba720fbde30d9e6e3c2d3fb951c41eec8e455a54
+
+* Created fields for Comment entity
+* Added getters and setters for Comment entity
+* Added OneTomany and ManyToOne database mapping to Comment entity
+* Fixed imports in Post class
+* Fixed checkstyle bugs in Post class
+* Modifed timestamps, added @EnableJpaAuditing, added @column(name = "comment_id"), fixed typing errors
+https://github.com/upastushyna/Mention/commit/9f45846f58722dfa8bac7aa93acdb283179cc73d
+
+* Added Lombok data handler and removed old getters and setters in Entities
+* Added MessageDao and MessageService interfaces and implementations
+* Created MessageController
+* Updated User, Post, Comment, Message entities to reflect changes to data handling
+https://github.com/upastushyna/Mention/commit/d15de276f92dfcd3eaaa2a89193d1f8fdfdeecd8
+
+* Implemented CrudRepository
+* Implemented JpaRepository, replaced field injection to constructor injection in services implementaitons, removed commented code
+* Updated travis script and removed Jacoco
+* Deleted *DaoImpl files
+* Added constructor injection to all controllers
+https://github.com/upastushyna/Mention/commit/2aed4984b9b50b3e4261def28d1c811b85556f59
