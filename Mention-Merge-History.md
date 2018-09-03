@@ -188,3 +188,35 @@ https://github.com/upastushyna/Mention/commit/a143f76704a3bedf23c057356b23e2551b
 
 **August 1, 2018:**
 
+Added simple login with DTO, new Service and new controller. Poulated Database with users on startup:
+https://github.com/upastushyna/Mention/commit/0559dfc3e8714b1c01fdf4266c1e2e3fc164fcc0
+***
+Added proxy. Added user registration on front-end:
+https://github.com/upastushyna/Mention/commit/5686af4ada429613c5394841bf6b04118f5f7f4a
+
+**August 2, 2018:**
+
+Added post bean. Filled DB from bean. Reformatted code. Deleted package-lock.json:
+https://github.com/upastushyna/Mention/commit/7425dfea677ef3ce110e0f886033744c2fa16832
+***
+Added Navigation to components. Normalized styles for Login and Registration forms:
+https://github.com/upastushyna/Mention/commit/2903e5bd2afd99af7b544e0bf576f7ed58879cbc
+***
+Created Feed component. Created DTO, Service, Controller for Post viewing:
+https://github.com/upastushyna/Mention/commit/e4de73b91440eb78269ab874f65c6ba47ae8ccfe
+
+**August 3, 2018:**
+
+Completed Navigation. Added containers to all components. Fixed styles in Login, Navigation, Registration and Content-Placement:
+https://github.com/upastushyna/Mention/commit/86d20dab2f90f297916696e095ea2d4118b4fb1a
+
+**August 4, 2018:**
+
+Added Header to Profile component and styles. Created post with comment form:
+https://github.com/upastushyna/Mention/commit/73ca1f1c398f13b74d70b9b1cbb36a08026acd4c
+
+**August 6, 2018:**
+
+Updated Post form:
+https://github.com/upastushyna/Mention/commit/3ffaa5f8d42af100879b71a88c543b093aa65083
+***
