@@ -220,3 +220,11 @@ https://github.com/upastushyna/Mention/commit/73ca1f1c398f13b74d70b9b1cbb36a0802
 Updated Post form:
 https://github.com/upastushyna/Mention/commit/3ffaa5f8d42af100879b71a88c543b093aa65083
 ***
+Added JUnit and Hamcrest for testing. Created Test classes skeletons. Added Coveralls to travis.yml. Added front-back posts implementation. Bug fixing:
+https://github.com/upastushyna/Mention/commit/0d95c1d888108f27599034323b69e5f66d8a7083
+***
+Refactored UserBefore class. Fixed UserRepositoryTest:
+https://github.com/upastushyna/Mention/commit/08c491cd16922c4490c1cebea75b258ec7f25eee
+***
+Added styles to comments and posts:
+https://github.com/upastushyna/Mention/commit/eebae945db52b2acfb4df79794dc86d08037d56b
