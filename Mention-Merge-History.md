@@ -228,3 +228,39 @@ https://github.com/upastushyna/Mention/commit/08c491cd16922c4490c1cebea75b258ec7
 ***
 Added styles to comments and posts:
 https://github.com/upastushyna/Mention/commit/eebae945db52b2acfb4df79794dc86d08037d56b
+
+**August 7, 2018:**
+
+Added User Page component and actions. Refactoring in "dto" package:
+https://github.com/upastushyna/Mention/commit/39660e37327fb880fbfa66fafe7e4582c20c1a0d
+***
+Implemented Chats. Added list of chats to User. Linked messages with chats:
+https://github.com/upastushyna/Mention/commit/dd485b7f7a2726dda642d074eab6b40d3abe5cfc
+***
+Added the ability to start a chat to User:
+https://github.com/upastushyna/Mention/commit/f7280cf79eeb9c2715b5d730bfc7160c98bac665
+***
+Remade Like. Implemented PostLike and CommentLike:
+https://github.com/upastushyna/Mention/commit/0d7aa901645f9a14573e6fdefdf2b581710dc6e4
+
+**August 8, 2018:**
+
+Moved plugins from parent pom.xml to child pom.xml (mention-server back) for coveralls test coverage. Deleted MessageRepositoryTest.java:
+https://github.com/upastushyna/Mention/commit/f2615209d9b5b8b8a0e332a8df9f25eb3935936c
+***
+Added CRUD tests to PostRepository. Updated plugins in parent pom.xml:
+https://github.com/upastushyna/Mention/commit/8eb644d447bf051c71d0a293c99feba259aa374d
+***
+Created MesageContainer and styles for it. Minor changes in other styles:
+https://github.com/upastushyna/Mention/commit/c46740cdf034c090e9401b9364ecd013cd6ff798
+***
+Updated chat component. Testing message creation in chats:
+https://github.com/upastushyna/Mention/commit/6b90eeeebbf3fdaf1f7ce968a5a68fd8086299fc
+***
+Added pom.xml in frontend. Corrected parent pom.xml and mention-server pom.xml server. Created launch scripts:
+https://github.com/upastushyna/Mention/commit/153132ee306f190e0cc7779d590bf1744ff013ef
+
+**August 9, 2018:**
+
+Fully implemented chats and messages reading functionality:
+https://github.com/upastushyna/Mention/commit/6557797202cd1ed043887737e74f5e38a077e501
