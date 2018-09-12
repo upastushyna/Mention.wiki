@@ -264,3 +264,9 @@ https://github.com/upastushyna/Mention/commit/153132ee306f190e0cc7779d590bf1744f
 
 Fully implemented chats and messages reading functionality:
 https://github.com/upastushyna/Mention/commit/6557797202cd1ed043887737e74f5e38a077e501
+
+**August 10, 2018:**
+
+Added the ability to create posts from the User Profile pages and from Feed:
+https://github.com/upastushyna/Mention/commit/72866c6eba9b881959bea556e155e204e018ebec
+***
